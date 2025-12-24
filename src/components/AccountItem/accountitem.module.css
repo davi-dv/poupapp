@@ -1,0 +1,35 @@
+.account {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 16px;
+}
+
+.account p {
+  margin: 0;
+}
+
+.details {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 120%;
+  font-weight: 500;
+  color: var(--neutral-text);
+  align-items: center;
+}
+
+.balanceContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 8px;
+}
+
+.balance {
+  color: var(--neutral-text);
+}
+
+.balanceValue {
+  color: var(--neutral-text);
+}
